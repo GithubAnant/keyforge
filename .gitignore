@@ -1,0 +1,14 @@
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local app bundles and release artifacts
+dist/
+*.dSYM/
+
+# Xcode local state
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
